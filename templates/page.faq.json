@@ -1,0 +1,109 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "faq_main_hbbryt": {
+      "type": "faq-main",
+      "blocks": {
+        "faq_item_jTa4Bb": {
+          "type": "faq_item",
+          "settings": {
+            "category": "category-1",
+            "question": "Is this for all hair types and textures?",
+            "answer": "<p>Yes - HairScripts works on all hair types, textures, and patterns. Hair biology is universal. If your follicles are weakened, this formula supports regrowth at the root level.</p>"
+          }
+        },
+        "faq_item_fcJ8N7": {
+          "type": "faq_item",
+          "settings": {
+            "category": "category-1",
+            "question": "How soon will I see results?",
+            "answer": "<p>Yes - HairScripts works on all hair types, textures, and patterns. Hair biology is universal. If your follicles are weakened, this formula supports regrowth at the root level.</p>"
+          }
+        },
+        "faq_item_UhQQU6": {
+          "type": "faq_item",
+          "settings": {
+            "category": "category-1",
+            "question": "Will this make me shed more before it gets better?",
+            "answer": "<p>Yes - HairScripts works on all hair types, textures, and patterns. Hair biology is universal. If your follicles are weakened, this formula supports regrowth at the root level.</p>"
+          }
+        },
+        "faq_item_Yp7GTz": {
+          "type": "faq_item",
+          "settings": {
+            "category": "category-2",
+            "question": "Can men use this too?",
+            "answer": "<p>Yes - HairScripts works on all hair types, textures, and patterns. Hair biology is universal. If your follicles are weakened, this formula supports regrowth at the root level.</p>"
+          }
+        },
+        "faq_item_RdDfP8": {
+          "type": "faq_item",
+          "settings": {
+            "category": "category-3",
+            "question": "What if I have had thinning for years?",
+            "answer": "<p>Yes - HairScripts works on all hair types, textures, and patterns. Hair biology is universal. If your follicles are weakened, this formula supports regrowth at the root level.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_jTa4Bb",
+        "faq_item_fcJ8N7",
+        "faq_item_UhQQU6",
+        "faq_item_Yp7GTz",
+        "faq_item_RdDfP8"
+      ],
+      "name": "FAQ main",
+      "settings": {
+        "right_image": "shopify://shop_images/bevy.webp",
+        "heading": "FreQuently Asked Questions",
+        "subheading": "<p>Answers to your most important questions about hair thinning, ingredients, and results.</p>",
+        "category_1_label": "Category A",
+        "category_2_label": "Category B",
+        "category_3_label": "Category C",
+        "category_4_label": "Category D",
+        "footer_text": "Still have questions?",
+        "button_label": "Contact us",
+        "button_link": "",
+        "section_bg": "#dbecec",
+        "content_bg": "#f1f0ec",
+        "heading_color": "#2b221e",
+        "subtext_color": "#6a5b51",
+        "tab_bg": "#f7f6f3",
+        "tab_text": "#6a5b51",
+        "tab_active_bg": "#3d7f7d",
+        "tab_active_text": "#ffffff",
+        "item_border": "#b9c7c3",
+        "item_bg": "rgba(0,0,0,0)",
+        "item_active_bg": "#3d7e7a",
+        "question_color": "#2b221e",
+        "question_active_color": "#ffffff",
+        "answer_color": "#ffffff",
+        "button_bg": "#c4a882",
+        "button_text": "#2b221e"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq_main_hbbryt"
+  ]
+}
