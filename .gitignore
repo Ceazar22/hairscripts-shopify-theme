@@ -1,0 +1,23 @@
+.DS_Store
+Thumbs.db
+
+# Local environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
+
+# Dependencies and build/cache output
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# Shopify CLI/runtime files that should not be committed
+.shopify/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
